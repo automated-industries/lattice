@@ -150,7 +150,9 @@ jobs:
   # runs in parallel with the unit/typecheck jobs rather than blocking them.
   e2e:
     name: Playwright e2e (chromium)
-    runs-on: ubuntu-latest
+    # Pinned: the locked Playwright version supports Ubuntu up to 24.04, and
+    # `ubuntu-latest` now resolves to 26.04. Move this together with Playwright.
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v4
