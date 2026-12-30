@@ -11,6 +11,7 @@ coverage/
 docs-generated/
 # Desktop build artifacts (produced by `deno desktop`; published to GitHub Releases, never committed)
 dist-desktop/
+dist-pkg/
 *.app
 *.dmg
 *.msi
